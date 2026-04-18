@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
+@import "leaflet/dist/leaflet.css";
+@import "@geoman-io/leaflet-geoman-free/dist/leaflet-geoman.css";
+
+@theme {
+  --font-sans: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --color-primary-pro: #2563eb;
+  --color-accent-pro: #10b981;
+  --color-bg-dark-pro: #0f172a;
+  --color-text-main-pro: #1e293b;
+  --color-text-light-pro: #64748b;
+}
+
+:root {
+  font-family: "Noto Sans Arabic", sans-serif;
+  --primary: #2563eb;
+  --accent: #10b981;
+  --bg-dark: #0f172a;
+  --panel-bg: rgba(255, 255, 255, 0.95);
+  --text-main: #1e293b;
+  --text-light: #64748b;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
+
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  background: var(--bg-dark) !important;
+}
+
+/* Custom styles for leaflet controls to match Professional Polish theme */
+.leaflet-pm-toolbar {
+  @apply rounded-lg shadow-xl border-0;
+  border: none !important;
+  background-color: white !important;
+  overflow: hidden;
+}
+
+.leaflet-pm-actions-container {
+  @apply bg-white rounded-md shadow-md border-0;
+  border: none !important;
+}
+
+.leaflet-bar a {
+  background-color: white !important;
+  color: var(--text-main) !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: #f8fafc !important;
+}
+
+/* Map Grid Overlay Effect */
+.map-grid-overlay {
+  pointer-events: none;
+  z-index: 400;
+  background-image: 
+      linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+}

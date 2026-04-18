@@ -1,0 +1,8 @@
+{
+  "name": "Remix: منصة خريطة TNB التفاعلية",
+  "description": "منصة لحساب مساحة البقع الأرضية وتكلفة الضريبة (TNB) باستخدام خرائط الأقمار الصناعية",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
